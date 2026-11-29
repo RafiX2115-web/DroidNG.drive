@@ -82,7 +82,7 @@ Jeżeli podoba Ci się DroidNG.drive:
 
 - ⭐ Zostaw gwiazdkę na GitHubie.
 - 💬 Dołącz do naszego [Discorda](https://discord.gg/8NtPvxHgbU).
-- 🎵 Zaobserwuj nas na [TikToku](https://www.tiktok.com/@rafix_21115).
+- 🎵 Zaobserwuj nas na [TikToku](https://www.tiktok.com/@rafix_2115).
 - 📊 Testuj aplikację i wysyłaj raporty.
 
 Dziękujemy za wsparcie i pomoc w rozwoju projektu!
