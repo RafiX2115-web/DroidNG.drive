@@ -46,7 +46,7 @@ Obecnie publiczna beta jest dostępna wyłącznie na Androida. Umieszczenie urz�
 
 1. Pobierz najnowszy plik APK z [GitHub Releases](https://github.com/RafiX2115-web/DroidNG.drive/releases).
 2. Zainstaluj aplikację DroidNG.drive.
-3. Przenieś folder legalnie zakupionej gry BeamNG.drive na telefon.
+3. Przenieś folder legalnie zakupionej gry BeamNG.drive na telefon lub Pobierz Pliki bezpośrednio ze Steam, Epic Games w ustawieniach Launchera.
 4. Uruchom launcher i przejdź do ustawień.
 5. W górnej części ustawień znajdź opcję wyboru folderu gry.
 6. Wybierz folder zawierający pliki BeamNG.drive.
