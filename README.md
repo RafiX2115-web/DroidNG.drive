@@ -6,7 +6,7 @@ DroidNG.drive to niezależny projekt umożliwiający uruchamianie BeamNG.drive n
 
 - 📥 [Pobierz DroidNG.drive](https://github.com/RafiX2115-web/DroidNG.drive/releases)
 - 💬 [Discord — społeczność i pomoc techniczna](https://discord.gg/8NtPvxHgbU)
-- 🎵 [TikTok — aktualności i prezentacje projektu](https://www.tiktok.com/@rafix_21115)
+- 🎵 [TikTok — aktualności i prezentacje projektu](https://www.tiktok.com/@rafix_2115)
 
 ## ✨ Najważniejsze funkcje
 
